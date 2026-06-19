@@ -1,0 +1,19 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Data & DB
+data/warehouse.db
+data/raw/*.csv
+
+# Logs
+logs/*.log
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
