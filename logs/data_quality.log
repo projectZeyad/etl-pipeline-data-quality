@@ -1,0 +1,22 @@
+2026-06-19 18:00:41,661 INFO    dq | [✗ FAIL] customers_missing_email                  9 violations
+2026-06-19 18:00:41,661 INFO    dq | [✓ PASS] customers_duplicate_email                0 violations
+2026-06-19 18:00:41,661 INFO    dq | [✓ PASS] products_invalid_price                   0 violations
+2026-06-19 18:00:41,661 INFO    dq | [✗ FAIL] order_items_negative_quantity            27 violations
+2026-06-19 18:00:41,662 INFO    dq | [✗ FAIL] orders_orphan_customer                   3 violations
+2026-06-19 18:00:41,662 INFO    dq | [✗ FAIL] order_items_orphan_order                 5 violations
+2026-06-19 18:00:41,662 INFO    dq | [✓ PASS] order_items_orphan_product               0 violations
+2026-06-19 18:00:41,662 INFO    dq | [✗ FAIL] orders_future_date                       1 violations
+2026-06-19 18:00:41,662 INFO    dq | [✓ PASS] orders_invalid_status                    0 violations
+2026-06-19 18:00:41,667 INFO    dq | ------------------------------------------------------------
+2026-06-19 18:00:41,667 INFO    dq | DQ summary: 4/9 checks passed, 5 failed
+2026-06-19 18:01:26,106 INFO    dq | [✗ FAIL] customers_missing_email                  9 violations
+2026-06-19 18:01:26,106 INFO    dq | [✓ PASS] customers_duplicate_email                0 violations
+2026-06-19 18:01:26,106 INFO    dq | [✓ PASS] products_invalid_price                   0 violations
+2026-06-19 18:01:26,106 INFO    dq | [✗ FAIL] order_items_negative_quantity            27 violations
+2026-06-19 18:01:26,107 INFO    dq | [✗ FAIL] orders_orphan_customer                   3 violations
+2026-06-19 18:01:26,107 INFO    dq | [✗ FAIL] order_items_orphan_order                 5 violations
+2026-06-19 18:01:26,107 INFO    dq | [✓ PASS] order_items_orphan_product               0 violations
+2026-06-19 18:01:26,107 INFO    dq | [✗ FAIL] orders_future_date                       1 violations
+2026-06-19 18:01:26,107 INFO    dq | [✓ PASS] orders_invalid_status                    0 violations
+2026-06-19 18:01:26,109 INFO    dq | ------------------------------------------------------------
+2026-06-19 18:01:26,109 INFO    dq | DQ summary: 4/9 checks passed, 5 failed

@@ -1,0 +1,26 @@
+2026-06-19 17:50:54,950 INFO    pipeline | ============================================================
+2026-06-19 17:50:54,950 INFO    pipeline | ETL pipeline run starting
+2026-06-19 17:50:54,950 INFO    src.extract | Extracted 201 rows from customers.csv
+2026-06-19 17:50:54,950 INFO    src.extract | Extracted 50 rows from products.csv
+2026-06-19 17:50:54,951 INFO    src.extract | Extracted 503 rows from orders.csv
+2026-06-19 17:50:54,954 INFO    src.extract | Extracted 1568 rows from order_items.csv
+2026-06-19 17:50:54,955 INFO    src.transform | Transformed customers: 201 -> 200 (dedup by customer_id)
+2026-06-19 17:50:54,955 INFO    src.transform | Transformed products: 50 rows
+2026-06-19 17:50:54,956 INFO    src.transform | Transformed orders: 503 rows
+2026-06-19 17:50:54,959 INFO    src.transform | Transformed order_items: 1568 rows
+2026-06-19 17:50:54,992 INFO    src.load | Schema initialized
+2026-06-19 17:50:55,000 INFO    src.load | Loaded 2321 total rows into /home/funky/projects/etl-pipeline-data-quality/data/warehouse.db
+2026-06-19 17:50:55,004 INFO    pipeline | Pipeline finished OK. 2321 rows in 0.05s
+2026-06-19 18:01:26,020 INFO    pipeline | ============================================================
+2026-06-19 18:01:26,020 INFO    pipeline | ETL pipeline run starting
+2026-06-19 18:01:26,020 INFO    src.extract | Extracted 201 rows from customers.csv
+2026-06-19 18:01:26,021 INFO    src.extract | Extracted 50 rows from products.csv
+2026-06-19 18:01:26,021 INFO    src.extract | Extracted 503 rows from orders.csv
+2026-06-19 18:01:26,024 INFO    src.extract | Extracted 1568 rows from order_items.csv
+2026-06-19 18:01:26,024 INFO    src.transform | Transformed customers: 201 -> 200 (dedup by customer_id)
+2026-06-19 18:01:26,024 INFO    src.transform | Transformed products: 50 rows
+2026-06-19 18:01:26,024 INFO    src.transform | Transformed orders: 503 rows
+2026-06-19 18:01:26,026 INFO    src.transform | Transformed order_items: 1568 rows
+2026-06-19 18:01:26,063 INFO    src.load | Schema initialized
+2026-06-19 18:01:26,071 INFO    src.load | Loaded 2321 total rows into /home/funky/projects/etl-pipeline-data-quality/data/warehouse.db
+2026-06-19 18:01:26,074 INFO    pipeline | Pipeline finished OK. 2321 rows in 0.05s
